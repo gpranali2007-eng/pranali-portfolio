@@ -1,0 +1,257 @@
+```css
+/* =========================
+   1. GLOBAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f7f3;
+    color: #18243a;
+    line-height: 1.7;
+}
+
+section {
+    padding: 90px 10%;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   2. NAVIGATION BAR
+========================= */
+
+header {
+    background-color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.04);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+}
+
+.logo {
+    font-size: 28px;
+    color: #172b4d;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: #344054;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #b58b55;
+}
+
+
+/* =========================
+   3. HOME SECTION
+========================= */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        #f8f7f3,
+        #eef1f5
+    );
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.welcome {
+    color: #ad8250;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #b58b55;
+}
+
+.hero h2 {
+    font-size: 21px;
+    color: #526078;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.welcome) {
+    max-width: 650px;
+    color: #667085;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #172b4d;
+    color: white;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #b58b55;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #172b4d;
+    border: 1px solid #172b4d;
+}
+
+.btn-outline:hover {
+    color: white;
+}
+
+
+/* =========================
+   4. SECTION HEADINGS
+========================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading p {
+    color: #b58b55;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    color: #172b4d;
+}
+
+
+/* =========================
+   5. ABOUT SECTION
+========================= */
+
+.about {
+    background-color: #ffffff;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    padding: 35px;
+    background-color: #f8f7f3;
+    border-radius: 12px;
+}
+
+.about-content h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    color: #667085;
+}
+
+
+/* =========================
+   6. EDUCATION SECTION
+========================= */
+
+.education-card {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    background-color: white;
+    border-left: 5px solid #b58b55;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+}
+
+.education-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.education-card h4 {
+    color: #526078;
+    margin-bottom: 15px;
+}
+
+.education-card p {
+    color: #667085;
+}
+
+
+/* =========================
+   7. SKILLS SECTION
+========================= */
+
+.skills {
+    background-color: #ffffff;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.skill-card {
+    background-color: #f8f7f3;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #e9e5dc;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0
